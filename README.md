@@ -10,6 +10,8 @@ Written in TypeScript, runs on [Bun](https://bun.sh).
 
 [Русская версия](./README.ru.md)
 
+[![tecspda/listmonk-mcp-ts MCP server](https://glama.ai/mcp/servers/tecspda/listmonk-mcp-ts/badges/score.svg)](https://glama.ai/mcp/servers/tecspda/listmonk-mcp-ts)
+
 ## Features
 
 - **Subscribers:** add, update, delete, change status, search with Listmonk SQL queries, look up by ID or email.

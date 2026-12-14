@@ -10,6 +10,8 @@ TypeScript-порт [rhnvrm/listmonk-mcp](https://github.com/rhnvrm/listmonk-mcp
 
 [English version](./README.md)
 
+[![tecspda/listmonk-mcp-ts MCP server](https://glama.ai/mcp/servers/tecspda/listmonk-mcp-ts/badges/score.svg)](https://glama.ai/mcp/servers/tecspda/listmonk-mcp-ts)
+
 ## Возможности
 
 - **Подписчики:** добавление, изменение, удаление, смена статуса, поиск по SQL-запросам Listmonk, поиск по ID или email.
